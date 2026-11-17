@@ -1,13 +1,13 @@
 {
   "manifest_version": 1,
-  "version": "2.1.0-beta",
+  "version": "2.2.0-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.1.0_Beta_Setup.exe",
-  "sha256": "94c8c3beff20f1e66f2a094fd8440074858a121a05a1832e7cb7fe2222afa030",
-  "size": 55420298,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.2.0_Beta_Setup.exe",
+  "sha256": "24adad3605c5d742a5d317a75093d8dfe8ef767c2a9871a68073c18b133e4835",
+  "size": 56030374,
   "required": false,
   "release_notes": [
-    "Nova classe de mostra, recorregut guiat i Ajuda actualitzada. Millores en la programació i importació de sessions, el Quadern, la Vista de grup i el treball amb situacions d'aprenentatge."
+    "Horari per a direcció amb hores lectives i no lectives, importació d'activitats més segura, Quadern més còmode (capçaleres, pestanyes, carpetes, moure i ocultar columnes), Seguiment «Per situació» i còpia automàtica de seguretat abans d'actualitzar les dades."
   ],
-  "published_at": "2026-10-05T21:35:45Z"
+  "published_at": "2026-11-17T14:47:27Z"
 }

@@ -1,13 +1,13 @@
 {
   "manifest_version": 1,
-  "version": "2.2.0-beta",
+  "version": "2.2.1-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.2.0_Beta_Setup.exe",
-  "sha256": "24adad3605c5d742a5d317a75093d8dfe8ef767c2a9871a68073c18b133e4835",
-  "size": 56030374,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.2.1_Beta_Setup.exe",
+  "sha256": "f074be540e72b799bcdb6caf107062ab217c3e6abf302fc54de5e0878e4caf33",
+  "size": 56013730,
   "required": false,
   "release_notes": [
-    "Horari per a direcció amb hores lectives i no lectives, importació d'activitats més segura, Quadern més còmode (capçaleres, pestanyes, carpetes, moure i ocultar columnes), Seguiment «Per situació» i còpia automàtica de seguretat abans d'actualitzar les dades."
+    "Correcció al Quadern: noms d'alumne i caselles quedaven desalineats després de registrar una qualificació. Si has registrat qualificacions amb la 2.2.0-beta, et recomanem repassar-les. Les teves dades es conserven."
   ],
-  "published_at": "2026-11-17T14:47:27Z"
+  "published_at": "2026-11-23T10:15:19Z"
 }

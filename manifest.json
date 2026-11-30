@@ -1,13 +1,13 @@
 {
   "manifest_version": 1,
-  "version": "2.2.1-beta",
+  "version": "2.2.2-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.2.1_Beta_Setup.exe",
-  "sha256": "f074be540e72b799bcdb6caf107062ab217c3e6abf302fc54de5e0878e4caf33",
-  "size": 56013730,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.2.2_Beta_Setup.exe",
+  "sha256": "7aa104b82639cc5b7b8249d4f801a0f8a618b9f57913192d4481e533ecb39654",
+  "size": 56051510,
   "required": false,
   "release_notes": [
-    "Correcció al Quadern: noms d'alumne i caselles quedaven desalineats després de registrar una qualificació. Si has registrat qualificacions amb la 2.2.0-beta, et recomanem repassar-les. Les teves dades es conserven."
+    "Correcció al Planificador: una sessió ja no es pot substituir sense avís. L'actualització no recupera les que ja s'haguessin substituït: si portes més d'un grup, repassa les sessions fetes, l'assistència i les observacions. Les teves dades es conserven."
   ],
-  "published_at": "2026-11-23T10:15:19Z"
+  "published_at": "2026-11-30T08:23:43Z"
 }

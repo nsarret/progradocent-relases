@@ -1,13 +1,16 @@
 {
   "manifest_version": 1,
-  "version": "2.2.2-beta",
+  "version": "2.3.0-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.2.2_Beta_Setup.exe",
-  "sha256": "7aa104b82639cc5b7b8249d4f801a0f8a618b9f57913192d4481e533ecb39654",
-  "size": 56051510,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.0_Beta_Setup.exe",
+  "sha256": "ef3d02b67c5e900714097626aa07bd974188eacabf17456f0431d09858f3f80d",
+  "size": 56623238,
   "required": false,
   "release_notes": [
-    "Correcció al Planificador: una sessió ja no es pot substituir sense avís. L'actualització no recupera les que ja s'haguessin substituït: si portes més d'un grup, repassa les sessions fetes, l'assistència i les observacions. Les teves dades es conserven."
+    "Qualificacions de rúbrica amb context: cada nota guarda de quin curs i grup és, i per escriure'n una de nova cal dir-ho (mai se suposa). Les notes que ja tenies es conserven totes, però no compten al Seguiment, la fitxa ni la Vista de grup fins que n'assignes el context amb «Assignar context…» (amb previsualització i desfer; mai automàtic). El Quadern les mostra igualment.",
+    "Substitucions: períodes de substitució en un centre amb grups, horari i configuració propis; PrograDocent no esborra mai les dades docents dels grups arxivats.",
+    "Assistència, còpies de seguretat i «Restablir PrograDocent» amb més comprovacions; selector de rúbriques al Quadern i vincles curriculars editables.",
+    "IMPORTANT: canvia el format de la base de dades. Fes una còpia de seguretat abans d'actualitzar: les versions anteriors ja no podran obrir les dades d'aquesta. Per tornar enrere, restaura la còpia feta abans d'actualitzar."
   ],
-  "published_at": "2026-11-30T08:23:43Z"
+  "published_at": "2026-12-04T20:27:32Z"
 }

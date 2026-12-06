@@ -1,16 +1,16 @@
 {
   "manifest_version": 1,
-  "version": "2.3.0-beta",
+  "version": "2.3.1-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.0_Beta_Setup.exe",
-  "sha256": "ef3d02b67c5e900714097626aa07bd974188eacabf17456f0431d09858f3f80d",
-  "size": 56623238,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.1_Beta_Setup.exe",
+  "sha256": "adecd755efa245da9791638a555eed2e48ff8eb54f2989ce710e65e27b6505d4",
+  "size": 56621998,
   "required": false,
   "release_notes": [
-    "Qualificacions de rúbrica amb context: cada nota guarda de quin curs i grup és, i per escriure'n una de nova cal dir-ho (mai se suposa). Les notes que ja tenies es conserven totes, però no compten al Seguiment, la fitxa ni la Vista de grup fins que n'assignes el context amb «Assignar context…» (amb previsualització i desfer; mai automàtic). El Quadern les mostra igualment.",
-    "Substitucions: períodes de substitució en un centre amb grups, horari i configuració propis; PrograDocent no esborra mai les dades docents dels grups arxivats.",
-    "Assistència, còpies de seguretat i «Restablir PrograDocent» amb més comprovacions; selector de rúbriques al Quadern i vincles curriculars editables.",
-    "IMPORTANT: canvia el format de la base de dades. Fes una còpia de seguretat abans d'actualitzar: les versions anteriors ja no podran obrir les dades d'aquesta. Per tornar enrere, restaura la còpia feta abans d'actualitzar."
+    "Horari: tornar a desar una casella d'Exclusiva, encara que no hi canviïs res, ja no fa perdre els lligams amb les tasques de la Llibreta. Canviar-ne el nom o tornar a desar una sessió de diverses franges també els conserva.",
+    "Si una acció hauria de treure algun lligam (buidar la casella, canviar-ne el tipus, escurçar-la o treure'n la franja de l'horari), abans t'ho pregunta; si no ho confirmes, no canvia res. Les tasques de la Llibreta no s'esborren mai.",
+    "Els lligams que es van perdre abans d'aquesta correcció no es recuperen sols.",
+    "Aquesta versió substitueix la 2.3.0-beta sense canviar el format de les dades: s'actualitza sobre la mateixa instal·lació i conserves totes les teves dades."
   ],
-  "published_at": "2026-12-04T20:27:32Z"
+  "published_at": "2026-12-06T15:01:35Z"
 }

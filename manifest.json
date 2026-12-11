@@ -1,16 +1,18 @@
 {
   "manifest_version": 1,
-  "version": "2.3.1-beta",
+  "version": "2.3.2-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.1_Beta_Setup.exe",
-  "sha256": "adecd755efa245da9791638a555eed2e48ff8eb54f2989ce710e65e27b6505d4",
-  "size": 56621998,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.2_Beta_Setup.exe",
+  "sha256": "645c3449a8b2b6c74eb136cbcd2bef596021a89dd29e53396d229359c4bb988b",
+  "size": 56644483,
   "required": false,
   "release_notes": [
-    "Horari: tornar a desar una casella d'Exclusiva, encara que no hi canviïs res, ja no fa perdre els lligams amb les tasques de la Llibreta. Canviar-ne el nom o tornar a desar una sessió de diverses franges també els conserva.",
-    "Si una acció hauria de treure algun lligam (buidar la casella, canviar-ne el tipus, escurçar-la o treure'n la franja de l'horari), abans t'ho pregunta; si no ho confirmes, no canvia res. Les tasques de la Llibreta no s'esborren mai.",
-    "Els lligams que es van perdre abans d'aquesta correcció no es recuperen sols.",
-    "Aquesta versió substitueix la 2.3.0-beta sense canviar el format de les dades: s'actualitza sobre la mateixa instal·lació i conserves totes les teves dades."
+    "Canvi: modificar el màxim d'un instrument de puntuació ja no canvia les columnes del Quadern que ja existeixen, ni les notes que s'hi posin. El màxim nou val per a les columnes que creïs després.",
+    "Canvi: una columna del Quadern amb notes ja no es pot eliminar després de confirmar-ho; primer cal buidar-ne les caselles, una a una. En una puntuació, esborra el número i prem Tab.",
+    "Una activitat, situació, instrument, columna, indicador o saber amb notes o observacions ja no es pot eliminar, i el missatge diu per què. Tampoc una sessió feta o amb registres.",
+    "Tornar a desar ja no treu el que la pantalla no mostrava (docències, horari, situacions, sabers, indicadors i «El meu currículum»).",
+    "El que es va perdre abans d'aquesta correcció no es recupera sol.",
+    "Aquesta versió substitueix la 2.3.1-beta sense canviar el format de les dades: s'actualitza sobre la mateixa instal·lació i conserves totes les teves dades."
   ],
-  "published_at": "2026-12-06T15:01:35Z"
+  "published_at": "2026-12-11T10:50:29Z"
 }

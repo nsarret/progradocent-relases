@@ -1,18 +1,20 @@
 {
   "manifest_version": 1,
-  "version": "2.3.2-beta",
+  "version": "2.3.3-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.2_Beta_Setup.exe",
-  "sha256": "645c3449a8b2b6c74eb136cbcd2bef596021a89dd29e53396d229359c4bb988b",
-  "size": 56644483,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.3_Beta_Setup.exe",
+  "sha256": "45db02b414d5756ecbf1a207d124e2cb43dfe821d4d330c274af7805c6f32a93",
+  "size": 56670138,
   "required": false,
   "release_notes": [
-    "Canvi: modificar el màxim d'un instrument de puntuació ja no canvia les columnes del Quadern que ja existeixen, ni les notes que s'hi posin. El màxim nou val per a les columnes que creïs després.",
-    "Canvi: una columna del Quadern amb notes ja no es pot eliminar després de confirmar-ho; primer cal buidar-ne les caselles, una a una. En una puntuació, esborra el número i prem Tab.",
-    "Una activitat, situació, instrument, columna, indicador o saber amb notes o observacions ja no es pot eliminar, i el missatge diu per què. Tampoc una sessió feta o amb registres.",
-    "Tornar a desar ja no treu el que la pantalla no mostrava (docències, horari, situacions, sabers, indicadors i «El meu currículum»).",
-    "El que es va perdre abans d'aquesta correcció no es recupera sol.",
-    "Aquesta versió substitueix la 2.3.1-beta sense canviar el format de les dades: s'actualitza sobre la mateixa instal·lació i conserves totes les teves dades."
+    "S'ha corregit un error que podia incloure informació d'altres grups en els informes i les exportacions.",
+    "Els informes afectats identifiquen el centre, el grup i el curs corresponents.",
+    "Els informes de situacions d'aprenentatge es generen per defecte sense dades personals de l'alumnat, per facilitar-ne la compartició.",
+    "S'ha reforçat la protecció de les sessions fetes, cancel·lades o amb registres per evitar eliminacions accidentals i pèrdues d'informació.",
+    "Es protegeixen les situacions d'aprenentatge i les activitats vinculades a sessions amb historial.",
+    "Si una modificació no es pot aplicar amb seguretat, es conserva l'estat anterior.",
+    "Aquesta actualització manté el format de les dades de la versió 2.3.2-beta. Es recomana fer una còpia de seguretat abans d'actualitzar.",
+    "Les cancel·lacions desfetes en versions anteriors poden no haver deixat un historial identificable. Revisa aquestes sessions abans d'eliminar-les."
   ],
-  "published_at": "2026-12-11T10:50:29Z"
+  "published_at": "2026-12-15T12:36:18Z"
 }

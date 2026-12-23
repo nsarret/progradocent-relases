@@ -1,20 +1,17 @@
 {
   "manifest_version": 1,
-  "version": "2.3.3-beta",
+  "version": "2.3.4-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.3_Beta_Setup.exe",
-  "sha256": "45db02b414d5756ecbf1a207d124e2cb43dfe821d4d330c274af7805c6f32a93",
-  "size": 56670138,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.4_Beta_Setup.exe",
+  "sha256": "7b2482a2ba83bfdfdbf709357c655a343f6ddfff7f4748e6d511cf7e7bc8f179",
+  "size": 56666313,
   "required": false,
   "release_notes": [
-    "S'ha corregit un error que podia incloure informació d'altres grups en els informes i les exportacions.",
-    "Els informes afectats identifiquen el centre, el grup i el curs corresponents.",
-    "Els informes de situacions d'aprenentatge es generen per defecte sense dades personals de l'alumnat, per facilitar-ne la compartició.",
-    "S'ha reforçat la protecció de les sessions fetes, cancel·lades o amb registres per evitar eliminacions accidentals i pèrdues d'informació.",
-    "Es protegeixen les situacions d'aprenentatge i les activitats vinculades a sessions amb historial.",
-    "Si una modificació no es pot aplicar amb seguretat, es conserva l'estat anterior.",
-    "Aquesta actualització manté el format de les dades de la versió 2.3.2-beta. Es recomana fer una còpia de seguretat abans d'actualitzar.",
-    "Les cancel·lacions desfetes en versions anteriors poden no haver deixat un historial identificable. Revisa aquestes sessions abans d'eliminar-les."
+    "La configuració inicial, la Benvinguda i «Importar alumnat» es veuen millor en pantalles petites o amb el text ampliat.",
+    "Quan el contingut no hi cap, apareix una barra de desplaçament en lloc d'aixafar els camps.",
+    "A la configuració inicial i a «Importar alumnat», els botons de sota es mantenen sempre a la vista.",
+    "Aquestes pantalles funcionen igual que abans i les teves dades mantenen el format de la versió 2.3.3-beta.",
+    "Es recomana fer una còpia de seguretat abans d'actualitzar."
   ],
-  "published_at": "2026-12-15T12:36:18Z"
+  "published_at": "2026-12-23T11:51:33Z"
 }

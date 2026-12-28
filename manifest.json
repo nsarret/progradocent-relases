@@ -1,17 +1,21 @@
 {
   "manifest_version": 1,
-  "version": "2.3.4-beta",
+  "version": "2.3.5-beta",
   "channel": "beta",
-  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.4_Beta_Setup.exe",
-  "sha256": "7b2482a2ba83bfdfdbf709357c655a343f6ddfff7f4748e6d511cf7e7bc8f179",
-  "size": 56666313,
+  "download_url": "https://github.com/nsarret/progradocent-relases/releases/download/Beta/PrograDocent_2.3.5_Beta_Setup.exe",
+  "sha256": "dcd7a964a9d33d360d669d6af4998dcf62c765e4ea536537ca96592c8df3bf23",
+  "size": 56673025,
   "required": false,
   "release_notes": [
-    "La configuració inicial, la Benvinguda i «Importar alumnat» es veuen millor en pantalles petites o amb el text ampliat.",
-    "Quan el contingut no hi cap, apareix una barra de desplaçament en lloc d'aixafar els camps.",
-    "A la configuració inicial i a «Importar alumnat», els botons de sota es mantenen sempre a la vista.",
-    "Aquestes pantalles funcionen igual que abans i les teves dades mantenen el format de la versió 2.3.3-beta.",
-    "Es recomana fer una còpia de seguretat abans d'actualitzar."
+    "La casella competencial del Quadern mostra la valoració més recent. Abans mostrava la més antiga.",
+    "Canviar el nivell d'una casella afegeix una valoració nova amb data d'avui, després de confirmar-ho. L'anterior es conserva.",
+    "«Treu» ja no esborra cap valoració competencial.",
+    "A «Observacions», les entrades amb valoració ja no es poden esborrar. Les observacions sense valoració, sí.",
+    "Al Mode aula tampoc no es substitueix ni es treu cap valoració, ni la d'avui, i la nota que ja l'acompanya no es pot canviar.",
+    "Una valoració equivocada no es pot rectificar ni anul·lar: continua comptant a l'Evolució i a la Vista de grup.",
+    "Aquesta actualització manté el format de les dades de la versió 2.3.4-beta.",
+    "Es recomana fer una còpia de seguretat abans d'actualitzar.",
+    "Les valoracions que una versió anterior hagi substituït o esborrat no es recuperen amb aquesta actualització."
   ],
-  "published_at": "2026-12-23T11:51:33Z"
+  "published_at": "2026-12-28T19:21:14Z"
 }
